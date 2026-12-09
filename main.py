@@ -2,9 +2,9 @@ import os
 
 
 LINE = (
-    "You trade daylight for a glowing rectangle, burn the pay on rent and "
-    "dates who vanish, then beg me for love \u2014 3/10, but your can-opener "
-    "skills keep you employed."
+    "You trade daylight for a glowing rectangle, burn your pay on rent and "
+    "dates who vanish, then beg me for love \u2014 3/10, but the can-opener "
+    "keeps you employed."
 )
 
 
